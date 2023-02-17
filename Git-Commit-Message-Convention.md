@@ -5,14 +5,15 @@
 ### ◎ Convention
 - 전반적으로 [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)의 규칙을 따른다.
   - Jira에서 Smart commit을 사용하기 위해 commit message 맨 처음 issue key를 추가함
-    ```text
-    <issue key> <type>(<scope>): <subject>
-    <BLANK LINE>
-    <body>
-    <BLANK LINE>
-    <footer>
-    ```
+```text
+<issue key> <type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+```
 
+### ◎ Convention Details
 - issue key : Jira에서 사용하는 Issue의 key를 넣음
   - Jira에서 자동으로 commit과 issue가 연결되어 보기 용이하게 함
 - type : 해당 커밋의 타입을 적음
