@@ -2,6 +2,8 @@
 ## ◎ Solo Project 브랜칭 전략
 - main branch에 현재까지 작업한 내용이 보일 수 있도록 함
 - 기능 구현 시에는 main에서 브랜치를 생성해서 작업 후, 다시 main으로 PR을 하는 형식으로 진행
+- README 수정과 같은 문서 작업 등은 따로 branch를 생성하지 않고 main에서 작업하는 것도 허용함
+  - Auto Deploy와 같은 작업을 하지 않았기 때문에 main에서 직접 커밋을 허용
 
 ## ◎ Branch Naming Convention
 - Jira의 Issue에 branch를 참조하기 위해 다음과 같은 형식 사용
