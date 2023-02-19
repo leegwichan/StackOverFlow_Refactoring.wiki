@@ -11,7 +11,7 @@
 <issue key>/<type>/<scope>
 ```
 
-## ◎ Branch Naming Convention
+### ◎ Branch Naming Convention Details
   - issue key : Jira에서 사용하는 Issue의 key를 넣음
     - Jira에서 자동으로 branch과 issue가 연결되어 보기 용이하게 함
   - type : feat, refactor, chore 등의 적당한 영어 단어 사용
