@@ -1,4 +1,6 @@
 - 해당 리팩토링 항목마다 기존 문제점 & 기대 효과를 작성할 것
+### 공통
+ - Side Bar 작성
 
 ### Sprint 1
 - Mapstruct 소개, 도입 이유
@@ -15,5 +17,5 @@
 - 하드 코딩의 문제점 & class 상수 사용
 
 ### Sprint 3
-- Code Convention 과 해당 이유
+- Code Convention 정리
 - 
