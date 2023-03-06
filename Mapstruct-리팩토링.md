@@ -19,8 +19,8 @@
   - 해당 사항들은 [블로그](https://velog.io/@gwichanlee/Mapstruct-Mapping-Mapperuses)에 정리 // 블로그 보완 필요해 보임
 
 ### ◎ Refactoring 효과
-- 중복 코드 감소
-- 
+- 중복 코드 감소 (관련 코드 58% 감소)
+- Mapstruct에서 제공하는 다양한 기능 사용
 
 ### ◎ Code 전후 비교
 ```java
