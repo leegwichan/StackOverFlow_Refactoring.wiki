@@ -3,8 +3,8 @@
  - Side Bar 작성
 
 ### Sprint 1
-- Mapstruct 소개, 도입 이유
-- Mapstruct 리팩토링 이유 & 과정
+- ~~Mapstruct 소개, 도입 이유~~
+- ~~Mapstruct 리팩토링 이유 & 과정~~
 
 ### Sprint 2
 - ~~Git Convention~~
