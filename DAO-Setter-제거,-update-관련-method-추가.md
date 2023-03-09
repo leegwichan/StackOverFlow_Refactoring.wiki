@@ -19,7 +19,7 @@
 - DAO의 field 값을 외부에서 함부로 변경할 수 없게 됨
   - 특정한 형식에 맞추어야만 변경하도록 함 ex)DAO의 update()
 
-### ◎ 관련 정리 자료 & Error Handling log
+### ◎ 코즈 작성시 정보 & Error Handling Log
 - [[Java] Optional](https://velog.io/@gwichanlee/Java-Optional)
 - [[Mapstruct] Setter에서 Builder로 변경할 때 NoSuchMethodError](https://velog.io/@gwichanlee/MapStruct-Setter%EC%97%90%EC%84%9C-Builder%EB%A1%9C-%EB%B3%80%EA%B2%BD%ED%95%A0-%EB%95%8C-NoSuchMethodError)
 
