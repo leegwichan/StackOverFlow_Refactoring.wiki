@@ -9,7 +9,7 @@
 ### [MapStruct Code Refactoring](https://github.com/leegwichan/StackOverFlow_Refactoring/wiki/Mapstruct-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
 
 # 📚 Sprint 2
-### [TemporaryPassword class refactoring](https://github.com/leegwichan/StackOverFlow_Refactoring/wiki/TemporaryPassword-refactoring)
+### [TemporaryPassword Class refactoring](https://github.com/leegwichan/StackOverFlow_Refactoring/wiki/TemporaryPassword-refactoring)
 ### [Entity : Setter 제거, update 관련 method 추가](https://github.com/leegwichan/StackOverFlow_Refactoring/wiki/DAO-Setter-%EC%A0%9C%EA%B1%B0,-update-%EA%B4%80%EB%A0%A8-method-%EC%B6%94%EA%B0%80)
 
 <br>
