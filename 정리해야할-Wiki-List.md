@@ -2,6 +2,10 @@
 ### 공통
  - ~~Side Bar 작성~~
 
+### 협업 Tool
+- Jira Workflow
+- Jira Automation
+
 ### Sprint 1
 - ~~Mapstruct 소개, 도입 이유~~
 - ~~Mapstruct 리팩토링 이유 & 과정~~
