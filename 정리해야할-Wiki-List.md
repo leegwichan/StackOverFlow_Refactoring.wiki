@@ -3,8 +3,8 @@
  - ~~Side Bar 작성~~
 
 ### 협업 Tool
-- Jira Workflow
-- Jira Automation
+- Jira Workflow (사진은 첨부 함)
+- Jira Automation (사진은 첨부 함)
 
 ### Sprint 1
 - ~~Mapstruct 소개, 도입 이유~~
